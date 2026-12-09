@@ -444,4 +444,71 @@ export const copy: Record<Lang, Copy> = {
 export const MAIL = "mailto:carcassonnehongkong@gmail.com?subject=Carcassonne%20Hong%20Kong";
 export const ARCHIVE = "https://sites.google.com/view/carcassonne-hong-kong/home";
 export const BGA = "https://boardgamearena.com";
-export const CCL = "https://carcassonne.gg";
+
+export type Film = { id: string; title: string };
+
+/** Embeds from the original Carcassonne Hong Kong site, in page order. */
+export const films: Film[] = [
+  { id: "695ADTS5v4M", title: "WTCOC 2026 Bronze · Hong Kong – Germany" },
+  { id: "7pyHHLy8Ldc", title: "Germany vs Hong Kong · 2026 bronze" },
+  { id: "tnFnLG_oArk", title: "Asian Cup 2024 final · Hong Kong – Thailand" },
+  { id: "X3JxfS1KF-0", title: "ATCOC 冠軍賽 香港 vs 泰國" },
+  { id: "soH2O0NvyBM", title: "卡卡頌都有香港隊 · 亞洲盃冠軍" },
+  { id: "lSj3TKxbVQ4", title: "2023 香港冬季網上聯賽 · 榜首打吡" },
+  { id: "3IsTMcsBbbk", title: "World Cup · Hong Kong vs Finland" },
+  { id: "XHDThRxoNag", title: "WTCOC 2025 · China – Hong Kong" },
+  { id: "4gdkqN2k33g", title: "Asian Cup 2024 semi · China – Hong Kong" },
+  { id: "7IC4gH8n-Oo", title: "Asian Cup 2024 · Hong Kong – Taiwan" },
+  { id: "TPvi8rf5mdM", title: "Asian Cup 2024 · Hong Kong vs Australia" },
+  { id: "ZI3BOs29xWY", title: "Asian Cup 2024 · Hong Kong – Vietnam" },
+  { id: "M3LGBOcxBD0", title: "WTCOC · USA – Hong Kong" },
+  { id: "-c1iuTSBraw", title: "ex-HK captain vs 2024 Hong Kong captain" },
+  { id: "uirc-QMGtmw", title: "World Cup · Hong Kong vs Taiwan" },
+  { id: "RXMm1vrt_1U", title: "World Cup · Brazil vs Hong Kong" },
+  { id: "9thVrZ09LsI", title: "HK Winter 2023 · Monastery" },
+  { id: "pwQn9NaOlas", title: "HK Winter 2023 · one point" },
+  { id: "W0U3kHI5hiU", title: "HK Winter 2023 · 40+ points" },
+];
+
+export type OutLink = { name: string; href: string; note?: string };
+
+export const communities: OutLink[] = [
+  { name: "Argentina", href: "https://carcassonne.com.ar/" },
+  { name: "Belgium", href: "https://carcassonnebelgium.weebly.com/" },
+  { name: "Brasil", href: "https://www.carcassonnebrasil.com/" },
+  { name: "Catalunya", href: "https://www.carcassonne.cat/" },
+  { name: "Colombia", href: "http://carcassonnecolombia.com/?i=1" },
+  { name: "Czechia", href: "https://carcassonne-czechia.netlify.app/" },
+  { name: "France", href: "https://carcassonnefrance.wordpress.com/" },
+  { name: "Guatemala", href: "https://guatessonne.com/" },
+  { name: "Hungary", href: "https://www.carcassonne.hu/" },
+  { name: "Japan", href: "https://sites.google.com/view/carcassonne-japan/" },
+  { name: "Malaysia", href: "https://www.instagram.com/carcassonnemalaysia/" },
+  { name: "Mexico", href: "https://carcassonnemex.zyrosite.com/" },
+  { name: "Portugal", href: "https://www.facebook.com/profile.php?id=100091358781332" },
+  { name: "Spain", href: "https://linktr.ee/CarcassonneSpain" },
+  { name: "Taiwan", href: "https://www.facebook.com/groups/294976061600072/?locale=zh_TW" },
+  { name: "United Kingdom", href: "https://carcassonne.uk/" },
+  { name: "Ukraine", href: "https://carcassonne.com.ua/en/" },
+];
+
+export const circuits: OutLink[] = [
+  { name: "World Champions", href: "https://carcassonne-meisterschaft.de/en/the-games.htm", note: "Essen" },
+  { name: "Champions League", href: "https://carcassonne.gg/", note: "carcassonne.gg" },
+  { name: "World Team Online", href: "https://www.carcassonne.cat/wtcoc/", note: "WTCOC" },
+  { name: "Board Game Arena", href: "https://boardgamearena.com", note: "Where we play" },
+];
+
+export const interviews: OutLink[] = [
+  { name: "Lam Chi Wo", href: "https://www.carcassonnebrasil.com/blog/lam-chi-wo", note: "Carcassonne Brazil" },
+  { name: "2018 Hong Kong finalists", href: "https://www.youtube.com/watch?v=0WuEtg3WTI0", note: "BG Port HK" },
+  { name: "Does starting matter?", href: "https://www.carcassonne.cat/2020/12/11/does-the-starting-player-have-an-advantage-in-carcassonne/", note: "carcassonne.cat" },
+];
+
+export const streamers: OutLink[] = [
+  { name: "Carcassonne Hong Kong", href: "https://www.youtube.com/@CarcassonneHK/videos", note: "YouTube" },
+  { name: "Alexey", href: "https://www.youtube.com/@AlexeysCarcassonneChannel", note: "YouTube" },
+  { name: "Nallerheim", href: "https://www.youtube.com/@nallerheim", note: "YouTube" },
+  { name: "SirMadnessTV", href: "https://www.twitch.tv/sirmadnesstv/videos", note: "Twitch" },
+];
+
